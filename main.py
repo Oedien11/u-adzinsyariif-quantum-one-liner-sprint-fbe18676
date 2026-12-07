@@ -1,0 +1,1 @@
+import os; o=os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"); os.makedirs(o, exist_ok=True); open(os.path.join(o, "entry.txt"), "w", encoding="utf-8").write("Schrödinger's cat owes me three months' rent — it has both moved out and is still napping on my couch, and I am too polite to observe it.")
